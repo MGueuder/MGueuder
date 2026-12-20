@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @MGueuder
-- 👀 I’m interested in Economics, Finance and Statistics
-- 🌱 I’m currently learning GitHub and Julia
-- 💞️ I’m looking to collaborate on R, Python and Julia
-- 📫 How to reach me: by Twitter (@maximegueuder)
+- 👀 I’m interested in Economics and Finance
+- 🌱 New on GitHub
+- 📫 How to reach me: by Bluesky (@mgueuder.bsky.social)
 
 <!---
 MGueuder/MGueuder is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
